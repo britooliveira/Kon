@@ -1,0 +1,33 @@
+﻿Registro;Data;Condutor;Quilometragem;Estimado?;Reparo
+1;29/03/2014;Renata Garcia;63000;No;"Troca de Oleo (Filtro); Limpeza do Sistema de Arrefecimento"
+2;22/07/2014;Renata Garcia;70627;No;"Troca do Reservatório de Água; Eurobarra (superaquicmento); Limpeza do Arrefecimento"
+3;22/12/2014;Renata Garcia;80000;No;"Troca do Filtro de Ar; tratamento da pintura e ar condicionado"
+4;09/01/2015;Renata Garcia;82904;No;Troca de Oleo (Filtro)
+5;10/06/2015;Renata Garcia;90000;No;"Troca do corpo de borboleta (TBI); Troca do Sensor de combustível"
+6;24/06/2015;Renata Garcia;90000;No;"Troca dos 4 pneus; Desempeno das rodas; Alinhamento e Balanceamento"
+7;25/04/2016;Renata Garcia;107000;No;Troca Pastilha Freio
+8;19/02/2017;Renata Garcia;120000;No;"Limpeza do Corpo Borboleta (TBI); Correia Dentada; Esticador; Velas; Oléo e Filtro; Troca de Bateria "
+9;03/01/2019;Renata Garcia;135000;Yes;"Pendências na Suspensão e calço superior motor; Troca óleo (filtro), filtro de ar, velas, aditivo arrefecimento "
+10;19/02/2021;Renata Garcia;165200;Yes;Troca Correia Dentada 
+11;29/07/2019;Renata Garcia;142600;Yes;Troca Bateria (Moura 60)
+12;06/03/2021;Renata Garcia;166400;Yes;Troca Pneus 
+13;25/05/2021;Renata Garcia;168700;Yes;Troca Pneus 
+14;04/05/2022;Renata Garcia;183367;No;Troca de Oleo (Filtro)
+15;18/07/2023;Matheus Brito;192748;No;"Pivôs  Suspensão; Amortecedor Traseiro; Filtro Combustível; Troca de Óleo (Filtro); Oléo direção; Coifas dos batentes; Balança; Amortecedor Tampa Traseiro; Tirantes; Calço Motor; Correia Dentada; Caixa de Direção Retificada; Fluido do Arrefecimento; Chicote Bomba Combustível"
+16;01/08/2023;Matheus Brito;192886;No;"Troca Pneus (eixo); Alinhamento e Balanceamento"
+17;19/10/2023;Matheus Brito;195521;No;Amortecedor Dianteiro
+18;20/10/2023;Matheus Brito;195589;No;Alinhamento e Teste Bateria (boa)
+19;01/03/2024;Matheus Brito;199000;No;Troca de disco e pastilha freio dianteiro
+20;02/03/2024;Matheus Brito;199000;No;Alinhamento e Balanceamento
+21;05/03/2024;Matheus Brito;199450;No;"Jogo de cabo de vela trocado; Filtro de Combustível trocado; Filtro de Ar do Motor trocado; Reparo e limpeza do bico; Limpeza Borboleta (TBI)"
+22;22/04/2024;Matheus Brito;201224;No;Troca de Óleo (Filtro)
+23;18/06/2024;Matheus Brito;203291;No;"Troca da Caixa de direção (Original); Troca das arruelas de vedação; Alinhamento"
+24;08/11/2024;Matheus Brito;208286;No;Troca de Óleo (filtro)
+25;10/02/2025;Matheus Brito;212928;No;Troca de Pneus (eixo traseiro)
+26;20/05/2025;Matheus Brito;217000;No;Troca de Oléo (Filtro)
+27;16/07/2025;Matheus Brito;219227;No;"Filtro Ar do Motor; Limpeza dos Bicos Injetores; Filtro de Combustível; Jogo de Velas; Troca Junta tampa válvula motor EVO; Tampa Reservatório Arrefecimento"
+28;08/12/2025;Matheus Brito;223060;No;Troca de Pneus
+29;30/12/2025;Matheus Brito;223386;No;Motor de Arranque (Porta Escova e Automático do Arranque)
+30;19/01/2026;Matheus Brito;223585;No;"Borracheiro para reparo de furo pneu dianteiro esquerdo; Alinhamento"
+31;06/03/2026;Matheus Brito;225319;No;Troca de Óleo (filtro)
+32;28/04/2026;Matheus Brito;226537;No;"Jogo de cabo de vela trocado; Aditivo Arrefecimento (concentrado e diluído com agua desmineralizada); Troca do jogo de pastilhas do freio; Óleo do freio"
